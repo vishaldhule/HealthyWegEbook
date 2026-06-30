@@ -1,0 +1,6 @@
+{
+  "name": "Healthy Weg - 30-Tage Gut Reset",
+  "description": "Entdecke den premium Ebook Guide '30-Tage Gut Reset' von Healthy Weg für darmfreundliche und antientzündliche Ernährung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
